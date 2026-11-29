@@ -1,0 +1,9 @@
+[27184:9044:1128/183143.621:WARNING:chrome\browser\signin\account_consistency_mode_manager.cc:74] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[27184:2068:1128/183143.639:ERROR:chrome\browser\extensions\external_registry_loader_win.cc:147] Missing value path for key Software\Google\Chrome\Extensions\dngcpimnedloihjnnfngkgjoidhnaolf.
+[27184:2068:1128/183143.639:ERROR:chrome\browser\extensions\external_registry_loader_win.cc:147] Missing value path for key Software\Google\Chrome\Extensions\fcoeoabgfenejglbffodgkkbkcdhcgfn.
+[30248:19484:1128/183143.810:ERROR:ui\gl\direct_composition_support.cc:616] AMD VideoProcessorGetOutputExtension failed: The parameter is incorrect. (0x80070057)
+[27184:9044:1128/183147.174:ERROR:components\device_event_log\device_event_log_impl.cc:198] [18:31:47.175] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[27184:2284:1128/183147.312:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+[27184:2284:1128/183150.073:ERROR:components\media_router\common\providers\cast\certificate\cast_crl.cc:444] CRL - Verification failed.
+[27184:2068:1128/183213.661:INFO:chrome\browser\extensions\extension_garbage_collector.cc:188] Garbage collection for extensions on file thread is complete.
+[27184:2284:1128/183214.345:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
