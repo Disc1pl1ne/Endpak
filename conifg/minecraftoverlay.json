@@ -1,0 +1,138 @@
+{
+  "browserVisible": true,
+  "screenshotsVisible": true,
+  "friendsVisible": false,
+  "notesVisible": false,
+  "calculatorVisible": false,
+  "timeVisible": false,
+  "spotifyVisible": false,
+  "appearanceVisible": false,
+  "browserPinned": false,
+  "screenshotsPinned": false,
+  "friendsPinned": false,
+  "notesPinned": false,
+  "calculatorPinned": false,
+  "timePinned": false,
+  "spotifyPinned": false,
+  "appearancePinned": false,
+  "overlayTheme": "CUSTOM",
+  "browserUrl": "https://www.google.com",
+  "activeBrowserTab": 0,
+  "browserTabs": [
+    {
+      "url": "https://www.google.com/",
+      "pinned": false
+    }
+  ],
+  "hue": 246.31573,
+  "saturation": 1.0,
+  "brightness": 1.0,
+  "tabHue": 220.0,
+  "tabSaturation": 0.12,
+  "tabBrightness": 0.18,
+  "tabOpacity": 0.9,
+  "pinnedTabOpacity": 0.65,
+  "taskbarVertical": false,
+  "browserPixelScale": 0.75,
+  "compatibilityMode": false,
+  "outputVolume": 1.0,
+  "outputDevice": "",
+  "openOverlayKey": 340,
+  "openOverlayKeySecond": 258,
+  "spotifyPreviousKey": 296,
+  "spotifyPreviousKeySecond": 0,
+  "spotifyPlayPauseKey": 297,
+  "spotifyPlayPauseKeySecond": 0,
+  "spotifyNextKey": 298,
+  "spotifyNextKeySecond": 0,
+  "timePauseKey": 299,
+  "timePauseKeySecond": 0,
+  "timeResetKey": 300,
+  "timeResetKeySecond": 0,
+  "timerSound": "pling",
+  "discordRpcEnabled": false,
+  "discordApplicationId": "",
+  "spotifyClientId": "",
+  "spotifyAccessToken": "",
+  "spotifyRefreshToken": "",
+  "spotifyTokenExpiresAtMillis": 0,
+  "spotifySearchBarEnabled": true,
+  "calculatorExpression": "",
+  "calculatorResult": "0",
+  "notesText": "",
+  "activeNoteIndex": 0,
+  "notes": [
+    {
+      "title": "Note 1",
+      "text": "",
+      "textSize": 1,
+      "bold": false,
+      "italic": false,
+      "opacity": 1.0,
+      "window": {
+        "x": 390,
+        "y": 217,
+        "width": 396,
+        "height": 180,
+        "positioned": true
+      }
+    }
+  ],
+  "essentialMessageHistory": [],
+  "browserWindow": {
+    "x": 16,
+    "y": 16,
+    "width": 348,
+    "height": 438,
+    "positioned": true
+  },
+  "screenshotsWindow": {
+    "x": 442,
+    "y": 16,
+    "width": 396,
+    "height": 174,
+    "positioned": true
+  },
+  "friendsWindow": {
+    "x": 315,
+    "y": 239,
+    "width": 396,
+    "height": 184,
+    "positioned": true
+  },
+  "notesWindow": {
+    "x": 0,
+    "y": 0,
+    "width": 396,
+    "height": 180,
+    "positioned": false
+  },
+  "calculatorWindow": {
+    "x": 442,
+    "y": 196,
+    "width": 320,
+    "height": 252,
+    "positioned": true
+  },
+  "timeWindow": {
+    "x": 442,
+    "y": 268,
+    "width": 320,
+    "height": 180,
+    "positioned": true
+  },
+  "spotifyWindow": {
+    "x": 132,
+    "y": 78,
+    "width": 360,
+    "height": 220,
+    "positioned": true
+  },
+  "appearanceWindow": {
+    "x": 442,
+    "y": 200,
+    "width": 396,
+    "height": 280,
+    "positioned": true
+  }
+}
